@@ -166,15 +166,15 @@ Features
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=crmaarimuthu&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=crmaarimuthu&theme=tokyonight"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=crmaarimuthu&layout=compact&theme=tokyonight"/>
 
 </p>
 
@@ -184,7 +184,7 @@ Features
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&margin-w=10"/>
+<img src="https://github-profile-trophy.vercel.app/?username=crmaarimuthu&theme=algolia&margin-w=10"/>
 
 </p>
 
@@ -192,7 +192,7 @@ Features
 
 # 📊 Contribution Graph
 
-[![Maari's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)](https://github.com/YOUR_USERNAME)
+[![Maari's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=crmaarimuthu&theme=tokyo-night)](https://github.com/crmaarimuthu)
 
 ---
 
@@ -214,16 +214,12 @@ Features
 
 <p align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/crmaarimuthu">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://linkedin.com/in/r-marimuthu21052000">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
 </a>
 
 </p>
@@ -234,6 +230,7 @@ Features
 
 ### ⚡ Building Intelligent Energy Systems with Embedded Technology
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=crmaarimuthu&label=Profile%20Views&color=0e75b6&style=flat"/>
 
-</div>
+<img src="https://komarev.com/ghpvc/?username=crmaarimuthu&label=Profile%20Views&color=0e75b6&style=flat"/>
+ZZZTEST
