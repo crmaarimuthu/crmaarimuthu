@@ -166,25 +166,7 @@ Features
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=crmaarimuthu&show_icons=true&theme=tokyonight"/>
-
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=crmaarimuthu&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=crmaarimuthu&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophy
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=crmaarimuthu&theme=algolia&margin-w=10"/>
 
 </p>
 
