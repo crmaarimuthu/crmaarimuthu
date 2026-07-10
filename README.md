@@ -11,14 +11,5 @@ Embedded Firmware Engineer at SimTestLab, based in Thanjavur, Tamil Nadu, India.
 - Communication Protocols: CAN, Modbus (TCP/RTU), UART, Ethernet, EtherCAT, SPI, I2C, isoSPI, XCP
 - Domains: BMS, EMS, BESS (Energy Storage), Automotive EV Systems, Industrial Automation, IEC Standards
 
-## Featured Projects
-- xmc4800-ethercat-canopen - EtherCAT/CANopen sample implementation on XMC4800
-- xmc4800-ethercat-canopen-v2 - updated version of the above
-- XMC4800_IoT_Connectivity_Kit - XMC4800 module connectivity code
-- Hardware-PCB-Project - hardware/PCB design work
-
-## GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=crmaarimuthu&show_icons=true&theme=default)
-
 ## Contact
 - LinkedIn: linkedin.com/in/r-marimuthu21052000
