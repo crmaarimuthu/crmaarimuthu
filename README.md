@@ -1,4 +1,4 @@
-# Hi there 👋 I'm C.R. Maari
+# Hi there 👋 I'm Marimuthu Rajagobal
 
 <div align="center">
 
