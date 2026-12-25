@@ -4,7 +4,7 @@
 
 <br />
 
-[![Explore 3D City](https://img.shields.io/badge/EXPLORE-3D%20CITY-00e5c6?style=for-the-badge&logo=three.js&logoColor=black)](https://github.com/crmaarimuthu/marimuthu-portfolio)
+[![Enter interactive city](https://img.shields.io/badge/ENTER-INTERACTIVE%20CITY-83ffe7?style=for-the-badge&logo=threedotjs&logoColor=071e29)](https://github.com/crmaarimuthu/marimuthu-portfolio/tree/main/src/app/city)
 [![Portfolio Source](https://img.shields.io/badge/PORTFOLIO-SOURCE-8e80ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/crmaarimuthu/marimuthu-portfolio)
 [![LinkedIn](https://img.shields.io/badge/CONNECT-LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/r-marimuthu21052000/)
 
@@ -20,15 +20,15 @@
 
 I'm **Marimuthu Rajagopal**, an embedded firmware engineer focused on reliable industrial software, battery energy storage and connected devices. I work across embedded C/C++, Python, Linux, industrial communication, diagnostics, and microcontrollers including **STM32** and **Infineon XMC4800**.
 
-My portfolio is also an evolving **playable 3D city and engineering office**. Walk around the environment, explore technical work, meet fictional NPCs and drive vehicles. This is an interactive portfolio experience, **not** a claim of real people or live industrial hardware.
+My portfolio includes an evolving **playable browser-based 3D city and engineering office**. Walk around the environment, explore technical work, meet fictional NPCs and drive vehicles. This is an interactive portfolio experience, **not** a claim of real people or live industrial hardware.
 
-### 🌆 Enter the engineering city
+### 🌆 A portfolio you can explore
 
 <a href="https://github.com/crmaarimuthu/marimuthu-portfolio"><img width="100%" src="assets/city-preview.svg" alt="Stylized isometric city preview linking to the open-source 3D portfolio" /></a>
 
 <div align="center">
 
-**[View the 3D portfolio source & local launch instructions](https://github.com/crmaarimuthu/marimuthu-portfolio#setup--desktop--codespaces--linux--macos--wsl)**
+**[Explore portfolio and launch instructions](https://github.com/crmaarimuthu/marimuthu-portfolio)**
 
 <sub>The GitHub README displays a static SVG illustration. The actual interactive Three.js environment runs in a browser after launching the portfolio app.</sub>
 
